@@ -2,7 +2,7 @@
        
 #   Welcome to the Zork_DrunkOdyssey wiki!
 
-##  OBJECTIVE
+##  **OBJECTIVE**
 Go home and talk to your girlfriend... she might be a lil mad..
 ----------------------------------------------------------
                          
