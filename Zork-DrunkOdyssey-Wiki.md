@@ -1,5 +1,7 @@
 ----------------------------------------------------------
-         Welcome to the Zork_DrunkOdyssey wiki!
+       
+#   Welcome to the Zork_DrunkOdyssey wiki!
+
 ----------------------------------------------------------
                          
 #  MAP
