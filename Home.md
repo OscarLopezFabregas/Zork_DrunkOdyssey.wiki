@@ -3,4 +3,4 @@
 ----------------------------------------------------------
                        Map
 ----------------------------------------------------------
-![](https://drive.google.com/open?id=0B_NZWXt4JQG5VGNMVDJ0T3hXRE0)
+![](https://drive.google.com/open?id=0B_NZWXt4JQG5VGNMVDJ0T3hXRE0.png)
