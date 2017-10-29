@@ -3,8 +3,9 @@ What follows are the commands that the player must write to perform different ac
 
 :fu: 1 word Actions:
 
-* Inventory: shows all the items you are carrying
-* Quit: quits the game
+* inventory: shows all the items you are carrying
+* commands: shows all the possible user actions
+* quit: quits the game
 
 :v: 2 word actions: 
 
