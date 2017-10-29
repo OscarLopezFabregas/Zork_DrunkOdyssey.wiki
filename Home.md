@@ -1,4 +1,4 @@
-# **Welcome to Drunk Odyssey! **
+# **Welcome to Drunk Odyssey!** 
 ## > After drinking going back home can be a long journey...
 
 * **Author:** Oscar Lopez Fabregas
